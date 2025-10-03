@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ms221\\Mohamed Shehata\\ITI Mansoura\\C#\\C# Advanced\\ExamProject\\ExamSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6103B424-486A-40BC-9B7F-BE53D14F8263}|ExamProject\\ExamProject.csproj|c:\\users\\ms221\\mohamed shehata\\iti mansoura\\c#\\c# advanced\\examproject\\examsolution\\examproject\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6103B424-486A-40BC-9B7F-BE53D14F8263}|ExamProject\\ExamProject.csproj|solutionrelative:examproject\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6103B424-486A-40BC-9B7F-BE53D14F8263}|ExamProject\\ExamProject.csproj|c:\\users\\ms221\\mohamed shehata\\iti mansoura\\c#\\c# advanced\\examproject\\examsolution\\examproject\\chooseallquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6103B424-486A-40BC-9B7F-BE53D14F8263}|ExamProject\\ExamProject.csproj|solutionrelative:examproject\\chooseallquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6103B424-486A-40BC-9B7F-BE53D14F8263}|ExamProject\\ExamProject.csproj|c:\\users\\ms221\\mohamed shehata\\iti mansoura\\c#\\c# advanced\\examproject\\examsolution\\examproject\\chooseonequestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6103B424-486A-40BC-9B7F-BE53D14F8263}|ExamProject\\ExamProject.csproj|solutionrelative:examproject\\chooseonequestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6103B424-486A-40BC-9B7F-BE53D14F8263}|ExamProject\\ExamProject.csproj|c:\\users\\ms221\\mohamed shehata\\iti mansoura\\c#\\c# advanced\\examproject\\examsolution\\examproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6103B424-486A-40BC-9B7F-BE53D14F8263}|ExamProject\\ExamProject.csproj|solutionrelative:examproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ms221\\Mohamed Shehata\\ITI Mansoura\\C#\\C# Advanced\\ExamProject\\ExamSolution\\ExamProject\\Program.cs",
+              "RelativeDocumentMoniker": "ExamProject\\Program.cs",
+              "ToolTip": "C:\\Users\\ms221\\Mohamed Shehata\\ITI Mansoura\\C#\\C# Advanced\\ExamProject\\ExamSolution\\ExamProject\\Program.cs",
+              "RelativeToolTip": "ExamProject\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T14:33:51.328Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "C:\\Users\\ms221\\Mohamed Shehata\\ITI Mansoura\\C#\\C# Advanced\\ExamProject\\ExamSolution\\ExamProject\\Exam.cs",
+              "RelativeDocumentMoniker": "ExamProject\\Exam.cs",
+              "ToolTip": "C:\\Users\\ms221\\Mohamed Shehata\\ITI Mansoura\\C#\\C# Advanced\\ExamProject\\ExamSolution\\ExamProject\\Exam.cs",
+              "RelativeToolTip": "ExamProject\\Exam.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:04:51.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChooseOneQuestion.cs",
+              "DocumentMoniker": "C:\\Users\\ms221\\Mohamed Shehata\\ITI Mansoura\\C#\\C# Advanced\\ExamProject\\ExamSolution\\ExamProject\\ChooseOneQuestion.cs",
+              "RelativeDocumentMoniker": "ExamProject\\ChooseOneQuestion.cs",
+              "ToolTip": "C:\\Users\\ms221\\Mohamed Shehata\\ITI Mansoura\\C#\\C# Advanced\\ExamProject\\ExamSolution\\ExamProject\\ChooseOneQuestion.cs",
+              "RelativeToolTip": "ExamProject\\ChooseOneQuestion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:04:10.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChooseAllQuestion.cs",
+              "DocumentMoniker": "C:\\Users\\ms221\\Mohamed Shehata\\ITI Mansoura\\C#\\C# Advanced\\ExamProject\\ExamSolution\\ExamProject\\ChooseAllQuestion.cs",
+              "RelativeDocumentMoniker": "ExamProject\\ChooseAllQuestion.cs",
+              "ToolTip": "C:\\Users\\ms221\\Mohamed Shehata\\ITI Mansoura\\C#\\C# Advanced\\ExamProject\\ExamSolution\\ExamProject\\ChooseAllQuestion.cs",
+              "RelativeToolTip": "ExamProject\\ChooseAllQuestion.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowB8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:04:06.597Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

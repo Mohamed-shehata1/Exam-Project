@@ -1,0 +1,6 @@
+[2025-09-29T18:03:28.6952580+03:00] TrueFalseQuestion: Header=General; Body=C# is statically typed.; Marks=2; Answers=[1. True* | 2. False]
+[2025-09-29T18:03:28.7041507+03:00] ChooseOneQuestion: Header=OOP; Body=Which is not a primitive type in C#?; Marks=3; Answers=[1. int | 2. string* | 3. object | 4. double]
+[2025-09-29T18:03:28.7048670+03:00] ChooseAllQuestion: Header=Languages; Body=Select strongly typed languages; Marks=5; Answers=[1. C#* | 2. Python | 3. JavaScript | 4. Java*]
+[2025-09-29T18:04:10.9234891+03:00] TrueFalseQuestion: Header=General; Body=C# is statically typed.; Marks=2; Answers=[1. True* | 2. False]
+[2025-09-29T18:04:10.9309786+03:00] ChooseOneQuestion: Header=OOP; Body=Which is not a primitive type in C#?; Marks=3; Answers=[1. int | 2. string* | 3. object | 4. double]
+[2025-09-29T18:04:10.9315875+03:00] ChooseAllQuestion: Header=Languages; Body=Select strongly typed languages; Marks=5; Answers=[1. C#* | 2. Python | 3. JavaScript | 4. Java*]
